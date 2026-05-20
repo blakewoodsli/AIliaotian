@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# optional npm cache
+.npm
+
+# ignore js files in dist only
+dist/**/*.js
